@@ -1,0 +1,12 @@
+[project]
+name = "get-bindu"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bindu>=2026.3.3",
+    "cookiecutter>=2.6.0",
+    "mcp>=1.25.0",
+    "mem0ai>=1.0.2",
+]

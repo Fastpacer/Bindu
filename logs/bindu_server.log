@@ -1,0 +1,553 @@
+2026-01-21 16:54:20.472 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 16:54:20.490 | INFO     | bindufy:bindufy:187 | Agent ID: d179385226c242aa80588c6a014777aa
+2026-01-21 16:54:21.205 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 16:54:21.539 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:d179385226c242aa80588c6a014777aa
+2026-01-21 16:54:21.543 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 16:54:21.656 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 16:54:21.712 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 16:54:21.717 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 16:54:21.720 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:d179385226c242aa80588c6a014777aa
+2026-01-21 16:54:21.723 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 16:54:21.726 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 16:54:21.731 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=d179385226c242aa80588c6a014777aa)
+2026-01-21 16:54:21.735 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:d179385226c242aa80588c6a014777aa' successfully bindufied!
+2026-01-21 16:54:21.738 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: d179385226c242aa80588c6a014777aa
+2026-01-21 16:54:55.161 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 16:54:55.318 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 16:54:55.324 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 16:54:56.206 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 16:54:56.211 | INFO     | factory:create_storage:66 | Creating storage backend: postgres
+2026-01-21 16:54:56.216 | INFO     | factory:create_storage:86 | Using PostgreSQL storage with SQLAlchemy (persistent)
+2026-01-21 16:54:56.312 | INFO     | postgres_storage:__init__:134 | PostgresStorage configured for DID 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:d179385226c242aa80588c6a014777aa' using schema 'did_bindu_salpekaratharva359_at_gmail_com_bindu_insigh_9cc6a28d'
+2026-01-21 16:54:56.318 | INFO     | postgres_storage:connect:146 | Connecting to PostgreSQL database with SQLAlchemy...
+2026-01-21 16:54:56.328 | ERROR    | postgres_storage:connect:199 | Failed to connect to PostgreSQL: invalid literal for int() with base 10: '<port>'
+2026-01-21 16:54:56.334 | Level 20 | after:log_it:44 | Finished call to '<unknown>' after 0.125(s), this was the 1st time calling it.
+2026-01-21 16:54:56.343 | Level 30 | before_sleep:log_it:65 | Retrying <unknown> in 0.24593511594518402 seconds as it raised ConnectionError: Failed to connect to PostgreSQL: invalid literal for int() with base 10: '<port>'.
+2026-01-21 16:54:56.618 | INFO     | factory:create_storage:66 | Creating storage backend: postgres
+2026-01-21 16:54:56.622 | INFO     | factory:create_storage:86 | Using PostgreSQL storage with SQLAlchemy (persistent)
+2026-01-21 16:54:56.626 | INFO     | postgres_storage:__init__:134 | PostgresStorage configured for DID 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:d179385226c242aa80588c6a014777aa' using schema 'did_bindu_salpekaratharva359_at_gmail_com_bindu_insigh_9cc6a28d'
+2026-01-21 16:54:56.631 | INFO     | postgres_storage:connect:146 | Connecting to PostgreSQL database with SQLAlchemy...
+2026-01-21 16:54:56.635 | ERROR    | postgres_storage:connect:199 | Failed to connect to PostgreSQL: invalid literal for int() with base 10: '<port>'
+2026-01-21 16:54:56.640 | Level 20 | after:log_it:44 | Finished call to '<unknown>' after 0.437(s), this was the 2nd time calling it.
+2026-01-21 16:54:56.647 | Level 30 | before_sleep:log_it:65 | Retrying <unknown> in 1.7113326089412881 seconds as it raised ConnectionError: Failed to connect to PostgreSQL: invalid literal for int() with base 10: '<port>'.
+2026-01-21 16:54:58.369 | INFO     | factory:create_storage:66 | Creating storage backend: postgres
+2026-01-21 16:54:58.374 | INFO     | factory:create_storage:86 | Using PostgreSQL storage with SQLAlchemy (persistent)
+2026-01-21 16:54:58.380 | INFO     | postgres_storage:__init__:134 | PostgresStorage configured for DID 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:d179385226c242aa80588c6a014777aa' using schema 'did_bindu_salpekaratharva359_at_gmail_com_bindu_insigh_9cc6a28d'
+2026-01-21 16:54:58.385 | INFO     | postgres_storage:connect:146 | Connecting to PostgreSQL database with SQLAlchemy...
+2026-01-21 16:54:58.388 | ERROR    | postgres_storage:connect:199 | Failed to connect to PostgreSQL: invalid literal for int() with base 10: '<port>'
+2026-01-21 16:54:58.395 | Level 20 | after:log_it:44 | Finished call to '<unknown>' after 2.187(s), this was the 3rd time calling it.
+2026-01-21 16:54:58.401 | Level 30 | before_sleep:log_it:65 | Retrying <unknown> in 3.341044553388323 seconds as it raised ConnectionError: Failed to connect to PostgreSQL: invalid literal for int() with base 10: '<port>'.
+2026-01-21 16:55:01.751 | INFO     | factory:create_storage:66 | Creating storage backend: postgres
+2026-01-21 16:55:01.756 | INFO     | factory:create_storage:86 | Using PostgreSQL storage with SQLAlchemy (persistent)
+2026-01-21 16:55:01.761 | INFO     | postgres_storage:__init__:134 | PostgresStorage configured for DID 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:d179385226c242aa80588c6a014777aa' using schema 'did_bindu_salpekaratharva359_at_gmail_com_bindu_insigh_9cc6a28d'
+2026-01-21 16:55:01.767 | INFO     | postgres_storage:connect:146 | Connecting to PostgreSQL database with SQLAlchemy...
+2026-01-21 16:55:01.772 | ERROR    | postgres_storage:connect:199 | Failed to connect to PostgreSQL: invalid literal for int() with base 10: '<port>'
+2026-01-21 16:55:01.775 | Level 20 | after:log_it:44 | Finished call to '<unknown>' after 5.562(s), this was the 4th time calling it.
+2026-01-21 16:55:01.779 | Level 30 | before_sleep:log_it:65 | Retrying <unknown> in 0.6113130580027915 seconds as it raised ConnectionError: Failed to connect to PostgreSQL: invalid literal for int() with base 10: '<port>'.
+2026-01-21 16:55:02.406 | INFO     | factory:create_storage:66 | Creating storage backend: postgres
+2026-01-21 16:55:02.410 | INFO     | factory:create_storage:86 | Using PostgreSQL storage with SQLAlchemy (persistent)
+2026-01-21 16:55:02.414 | INFO     | postgres_storage:__init__:134 | PostgresStorage configured for DID 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:d179385226c242aa80588c6a014777aa' using schema 'did_bindu_salpekaratharva359_at_gmail_com_bindu_insigh_9cc6a28d'
+2026-01-21 16:55:02.419 | INFO     | postgres_storage:connect:146 | Connecting to PostgreSQL database with SQLAlchemy...
+2026-01-21 16:55:02.424 | ERROR    | postgres_storage:connect:199 | Failed to connect to PostgreSQL: invalid literal for int() with base 10: '<port>'
+2026-01-21 16:55:02.428 | Level 20 | after:log_it:44 | Finished call to '<unknown>' after 6.218(s), this was the 5th time calling it.
+2026-01-21 16:55:02.538 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-01-21 17:00:25.419 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 17:00:25.427 | INFO     | bindufy:bindufy:187 | Agent ID: 2ec1e76a1cec43a3b86c2be42931f630
+2026-01-21 17:00:26.067 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 17:00:26.072 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:2ec1e76a1cec43a3b86c2be42931f630
+2026-01-21 17:00:26.077 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 17:00:26.098 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 17:00:26.133 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 17:00:26.136 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 17:00:26.139 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:2ec1e76a1cec43a3b86c2be42931f630
+2026-01-21 17:00:26.142 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 17:00:26.146 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 17:00:26.150 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=2ec1e76a1cec43a3b86c2be42931f630)
+2026-01-21 17:00:26.153 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:2ec1e76a1cec43a3b86c2be42931f630' successfully bindufied!
+2026-01-21 17:00:26.156 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: 2ec1e76a1cec43a3b86c2be42931f630
+2026-01-21 17:00:28.735 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 17:00:28.784 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 17:00:28.788 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 17:00:28.842 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 17:00:28.845 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-21 17:00:28.848 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-21 17:00:28.851 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-21 17:00:28.854 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-21 17:00:28.900 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-21 17:00:28.903 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-21 17:00:28.908 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-21 17:00:35.815 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-21 17:00:35.818 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-21 17:00:35.821 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-21 17:00:36.035 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-21 17:00:36.141 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-21 17:00:36.147 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-21 17:03:15.445 | WARNING  | applications:_favicon_endpoint:311 | Favicon not found: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\assets\light.svg
+2026-01-21 17:13:27.034 | INFO     | task_telemetry:wrapper:131 | TaskManager.send_message completed successfully
+2026-01-21 17:13:31.567 | Level 20 | after:log_it:44 | Finished call to '<unknown>' after 4.516(s), this was the 1st time calling it.
+2026-01-21 17:13:31.574 | Level 30 | before_sleep:log_it:65 | Retrying <unknown> in 0.6379778555741675 seconds as it raised ConnectionError: Failed to initialize Mem0 client. Ensure API keys/config are set..
+2026-01-21 17:13:31.599 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 17:13:32.271 | ERROR    | base:_handle_task_operation:146 | Task ab0ee4d1-3d65-4f8d-a423-86fcd58535fe failed: Task ab0ee4d1-3d65-4f8d-a423-86fcd58535fe already processed (state: failed, expected: submitted)
+2026-01-21 17:13:32.692 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 17:13:32.757 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 17:14:12.528 | INFO     | task_telemetry:wrapper:131 | TaskManager.send_message completed successfully
+2026-01-21 17:14:13.830 | Level 20 | after:log_it:44 | Finished call to '<unknown>' after 1.297(s), this was the 1st time calling it.
+2026-01-21 17:14:13.837 | Level 30 | before_sleep:log_it:65 | Retrying <unknown> in 0.9679150436947471 seconds as it raised ConnectionError: Failed to initialize Mem0 client. Ensure API keys/config are set..
+2026-01-21 17:14:13.845 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 17:14:13.884 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 17:14:14.845 | ERROR    | base:_handle_task_operation:146 | Task bdc214ee-4814-4607-81f6-cf73841c99d6 failed: Task bdc214ee-4814-4607-81f6-cf73841c99d6 already processed (state: failed, expected: submitted)
+2026-01-21 17:16:00.670 | INFO     | redis_scheduler:__aexit__:82 | Redis scheduler connection closed
+2026-01-21 17:16:00.674 | INFO     | applications:lifespan:431 | 🛑 TaskManager stopped
+2026-01-21 17:16:00.679 | INFO     | applications:lifespan:440 | 🧹 Cleaning up storage...
+2026-01-21 17:16:00.684 | INFO     | applications:lifespan:444 | ✅ Storage cleanup complete
+2026-01-21 17:16:00.691 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-01-21 17:16:00.696 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-01-21 17:16:00.702 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-01-21 17:17:18.333 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 17:17:18.342 | INFO     | bindufy:bindufy:187 | Agent ID: c2cc65252e524e98b23aa49215e0773d
+2026-01-21 17:17:18.971 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 17:17:18.976 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:c2cc65252e524e98b23aa49215e0773d
+2026-01-21 17:17:18.979 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 17:17:19.008 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 17:17:19.038 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 17:17:19.041 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 17:17:19.045 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:c2cc65252e524e98b23aa49215e0773d
+2026-01-21 17:17:19.049 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 17:17:19.052 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 17:17:19.055 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=c2cc65252e524e98b23aa49215e0773d)
+2026-01-21 17:17:19.059 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:c2cc65252e524e98b23aa49215e0773d' successfully bindufied!
+2026-01-21 17:17:19.062 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: c2cc65252e524e98b23aa49215e0773d
+2026-01-21 17:17:21.722 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 17:17:21.777 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 17:17:21.782 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 17:17:21.876 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 17:17:21.879 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-21 17:17:21.883 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-21 17:17:21.885 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-21 17:17:21.889 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-21 17:17:21.894 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-21 17:17:21.898 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-21 17:17:21.903 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-21 17:17:22.291 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-21 17:17:22.295 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-21 17:17:22.298 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-21 17:17:22.326 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-21 17:17:22.337 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-21 17:17:22.348 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-21 17:18:15.444 | INFO     | task_telemetry:wrapper:131 | TaskManager.send_message completed successfully
+2026-01-21 17:18:15.480 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 17:18:16.571 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 17:18:16.639 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 17:19:31.018 | INFO     | task_telemetry:wrapper:131 | TaskManager.send_message completed successfully
+2026-01-21 17:19:32.105 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 17:19:32.159 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 17:30:16.732 | INFO     | redis_scheduler:__aexit__:82 | Redis scheduler connection closed
+2026-01-21 17:30:16.739 | INFO     | applications:lifespan:431 | 🛑 TaskManager stopped
+2026-01-21 17:30:16.744 | INFO     | applications:lifespan:440 | 🧹 Cleaning up storage...
+2026-01-21 17:30:16.750 | INFO     | applications:lifespan:444 | ✅ Storage cleanup complete
+2026-01-21 17:30:16.755 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-01-21 17:30:16.760 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-01-21 17:30:16.767 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-01-21 17:41:18.350 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 17:41:18.360 | INFO     | bindufy:bindufy:187 | Agent ID: 94270de2906d48b391ae2b363bca0460
+2026-01-21 17:41:19.010 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 17:41:19.014 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:94270de2906d48b391ae2b363bca0460
+2026-01-21 17:41:19.018 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 17:41:19.049 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 17:41:19.076 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 17:41:19.080 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 17:41:19.083 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:94270de2906d48b391ae2b363bca0460
+2026-01-21 17:41:19.088 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 17:41:19.091 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 17:41:19.094 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=94270de2906d48b391ae2b363bca0460)
+2026-01-21 17:41:19.098 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:94270de2906d48b391ae2b363bca0460' successfully bindufied!
+2026-01-21 17:41:19.101 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: 94270de2906d48b391ae2b363bca0460
+2026-01-21 17:41:21.792 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 17:41:21.841 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 17:41:21.843 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 17:41:21.911 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 17:41:21.915 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-21 17:41:21.919 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-21 17:41:21.922 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-21 17:41:21.925 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-21 17:41:21.931 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-21 17:41:21.935 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-21 17:41:21.939 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-21 17:41:22.300 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-21 17:41:22.312 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-21 17:41:22.314 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-21 17:41:22.387 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-21 17:41:22.402 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-21 17:41:22.406 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-21 20:48:34.459 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 20:48:34.469 | INFO     | bindufy:bindufy:187 | Agent ID: f07c960bb4194f1e97d67253c42d11df
+2026-01-21 20:48:35.447 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 20:48:35.452 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:f07c960bb4194f1e97d67253c42d11df
+2026-01-21 20:48:35.455 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 20:48:35.489 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 20:48:35.515 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 20:48:35.521 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 20:48:35.524 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:f07c960bb4194f1e97d67253c42d11df
+2026-01-21 20:48:35.528 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 20:48:35.531 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 20:48:35.534 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=f07c960bb4194f1e97d67253c42d11df)
+2026-01-21 20:48:35.539 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:f07c960bb4194f1e97d67253c42d11df' successfully bindufied!
+2026-01-21 20:48:35.543 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: f07c960bb4194f1e97d67253c42d11df
+2026-01-21 20:48:38.431 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 20:48:38.490 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 20:48:38.493 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 20:48:38.569 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 20:48:38.572 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-21 20:48:38.576 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-21 20:48:38.579 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-21 20:48:38.582 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-21 20:48:38.587 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-21 20:48:38.590 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-21 20:48:38.594 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-21 20:48:39.024 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-21 20:48:39.028 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-21 20:48:39.031 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-21 20:48:39.156 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-21 20:48:39.174 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-21 20:48:39.178 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-21 20:48:39.187 | INFO     | redis_scheduler:__aexit__:82 | Redis scheduler connection closed
+2026-01-21 20:48:39.191 | INFO     | applications:lifespan:431 | 🛑 TaskManager stopped
+2026-01-21 20:48:39.197 | INFO     | applications:lifespan:440 | 🧹 Cleaning up storage...
+2026-01-21 20:48:39.201 | INFO     | applications:lifespan:444 | ✅ Storage cleanup complete
+2026-01-21 20:48:39.210 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-01-21 20:55:18.720 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 20:55:18.730 | INFO     | bindufy:bindufy:187 | Agent ID: 815535dcf8834c85b13f85f48baf5c01
+2026-01-21 20:55:19.429 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 20:55:19.434 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:815535dcf8834c85b13f85f48baf5c01
+2026-01-21 20:55:19.438 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 20:55:19.488 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 20:55:19.517 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 20:55:19.520 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 20:55:19.523 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:815535dcf8834c85b13f85f48baf5c01
+2026-01-21 20:55:19.528 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 20:55:19.532 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 20:55:19.535 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=815535dcf8834c85b13f85f48baf5c01)
+2026-01-21 20:55:19.538 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:815535dcf8834c85b13f85f48baf5c01' successfully bindufied!
+2026-01-21 20:55:19.543 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: 815535dcf8834c85b13f85f48baf5c01
+2026-01-21 20:55:22.366 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 20:55:22.415 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 20:55:22.419 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 20:55:22.488 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 20:55:22.492 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-21 20:55:22.495 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-21 20:55:22.499 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-21 20:55:22.502 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-21 20:55:22.510 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-21 20:55:22.513 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-21 20:55:22.517 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-21 20:55:22.900 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-21 20:55:22.903 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-21 20:55:22.906 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-21 20:55:22.951 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-21 20:55:22.967 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-21 20:55:22.970 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-21 20:55:22.980 | INFO     | redis_scheduler:__aexit__:82 | Redis scheduler connection closed
+2026-01-21 20:55:22.983 | INFO     | applications:lifespan:431 | 🛑 TaskManager stopped
+2026-01-21 20:55:22.988 | INFO     | applications:lifespan:440 | 🧹 Cleaning up storage...
+2026-01-21 20:55:22.992 | INFO     | applications:lifespan:444 | ✅ Storage cleanup complete
+2026-01-21 20:55:22.998 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-01-21 20:58:08.512 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 20:58:08.521 | INFO     | bindufy:bindufy:187 | Agent ID: ec191ec7826146b8b256a3b6370ebe89
+2026-01-21 20:58:09.247 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 20:58:09.251 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:ec191ec7826146b8b256a3b6370ebe89
+2026-01-21 20:58:09.254 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 20:58:09.286 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 20:58:09.308 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 20:58:09.316 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 20:58:09.321 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:ec191ec7826146b8b256a3b6370ebe89
+2026-01-21 20:58:09.324 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 20:58:09.327 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 20:58:09.331 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=ec191ec7826146b8b256a3b6370ebe89)
+2026-01-21 20:58:09.337 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:ec191ec7826146b8b256a3b6370ebe89' successfully bindufied!
+2026-01-21 20:58:09.340 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: ec191ec7826146b8b256a3b6370ebe89
+2026-01-21 20:58:11.929 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 20:58:11.980 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 20:58:11.983 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 20:58:12.048 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 20:58:12.052 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-21 20:58:12.056 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-21 20:58:12.059 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-21 20:58:12.061 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-21 20:58:12.067 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-21 20:58:12.071 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-21 20:58:12.075 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-21 20:58:12.451 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-21 20:58:12.456 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-21 20:58:12.459 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-21 20:58:12.490 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-21 20:58:12.507 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-21 20:58:12.511 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-21 21:04:20.545 | INFO     | redis_scheduler:__aexit__:82 | Redis scheduler connection closed
+2026-01-21 21:04:20.580 | INFO     | applications:lifespan:431 | 🛑 TaskManager stopped
+2026-01-21 21:04:20.583 | INFO     | applications:lifespan:440 | 🧹 Cleaning up storage...
+2026-01-21 21:04:20.586 | INFO     | applications:lifespan:444 | ✅ Storage cleanup complete
+2026-01-21 21:04:20.591 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-01-21 21:04:20.596 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-01-21 21:04:20.647 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-01-21 21:09:03.920 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 21:09:03.929 | INFO     | bindufy:bindufy:187 | Agent ID: 8f628050a410469884979139ba3b718f
+2026-01-21 21:09:04.740 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 21:09:04.748 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:8f628050a410469884979139ba3b718f
+2026-01-21 21:09:04.751 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 21:09:04.779 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 21:09:04.811 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 21:09:04.814 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 21:09:04.817 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:8f628050a410469884979139ba3b718f
+2026-01-21 21:09:04.820 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 21:09:04.824 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 21:09:04.829 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=8f628050a410469884979139ba3b718f)
+2026-01-21 21:09:04.832 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:8f628050a410469884979139ba3b718f' successfully bindufied!
+2026-01-21 21:09:04.836 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: 8f628050a410469884979139ba3b718f
+2026-01-21 21:09:07.585 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 21:09:07.635 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 21:09:07.638 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 21:09:07.707 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 21:09:07.712 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-21 21:09:07.715 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-21 21:09:07.718 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-21 21:09:07.722 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-21 21:09:07.731 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-21 21:09:07.734 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-21 21:09:07.737 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-21 21:09:08.223 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-21 21:09:08.226 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-21 21:09:08.229 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-21 21:09:08.315 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-21 21:09:08.328 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-21 21:09:08.334 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-21 21:37:01.121 | WARNING  | applications:_favicon_endpoint:311 | Favicon not found: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\assets\light.svg
+2026-01-21 21:37:16.831 | INFO     | task_telemetry:wrapper:131 | TaskManager.send_message completed successfully
+2026-01-21 21:37:16.851 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 21:37:17.987 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 21:37:18.077 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 21:43:04.004 | INFO     | redis_scheduler:__aexit__:82 | Redis scheduler connection closed
+2026-01-21 21:43:04.030 | INFO     | applications:lifespan:431 | 🛑 TaskManager stopped
+2026-01-21 21:43:04.035 | INFO     | applications:lifespan:440 | 🧹 Cleaning up storage...
+2026-01-21 21:43:04.038 | INFO     | applications:lifespan:444 | ✅ Storage cleanup complete
+2026-01-21 21:43:04.045 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-01-21 21:43:04.049 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-01-21 21:43:04.110 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-01-21 21:45:27.851 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 21:45:27.859 | INFO     | bindufy:bindufy:187 | Agent ID: 0aed56c41c7041a0b375134005b406c7
+2026-01-21 21:45:28.212 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 21:45:28.214 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:0aed56c41c7041a0b375134005b406c7
+2026-01-21 21:45:28.216 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 21:45:28.221 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 21:45:28.241 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 21:45:28.244 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 21:45:28.246 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:0aed56c41c7041a0b375134005b406c7
+2026-01-21 21:45:28.248 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 21:45:28.251 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 21:45:28.253 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=0aed56c41c7041a0b375134005b406c7)
+2026-01-21 21:45:28.255 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:0aed56c41c7041a0b375134005b406c7' successfully bindufied!
+2026-01-21 21:45:28.257 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: 0aed56c41c7041a0b375134005b406c7
+2026-01-21 21:45:30.448 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 21:45:30.487 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 21:45:30.489 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 21:45:30.537 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 21:45:30.539 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-21 21:45:30.540 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-21 21:45:30.542 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-21 21:45:30.544 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-21 21:45:30.548 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-21 21:45:30.551 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-21 21:45:30.553 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-21 21:45:30.975 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-21 21:45:30.978 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-21 21:45:30.980 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-21 21:45:31.003 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-21 21:45:31.013 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-21 21:45:31.019 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-21 21:46:39.618 | INFO     | task_telemetry:wrapper:131 | TaskManager.send_message completed successfully
+2026-01-21 21:46:39.642 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 21:46:40.737 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 21:46:40.842 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 22:11:23.808 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 22:11:23.823 | INFO     | bindufy:bindufy:187 | Agent ID: f5be80620d914690869fc4ad43bc9a74
+2026-01-21 22:11:24.606 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 22:11:24.610 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:f5be80620d914690869fc4ad43bc9a74
+2026-01-21 22:11:24.613 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 22:11:24.663 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 22:11:24.692 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 22:11:24.700 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 22:11:24.701 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:f5be80620d914690869fc4ad43bc9a74
+2026-01-21 22:11:24.704 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 22:11:24.706 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 22:11:24.708 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=f5be80620d914690869fc4ad43bc9a74)
+2026-01-21 22:11:24.710 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:f5be80620d914690869fc4ad43bc9a74' successfully bindufied!
+2026-01-21 22:11:24.712 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: f5be80620d914690869fc4ad43bc9a74
+2026-01-21 22:11:30.423 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 22:11:30.458 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 22:11:30.460 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 22:11:30.625 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 22:11:30.627 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-21 22:11:30.629 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-21 22:11:30.631 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-21 22:11:30.636 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-21 22:11:30.641 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-21 22:11:30.643 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-21 22:11:30.644 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-21 22:11:37.310 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-21 22:11:37.314 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-21 22:11:37.316 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-21 22:11:37.498 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-21 22:11:37.516 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-21 22:11:37.523 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-21 22:11:37.535 | INFO     | redis_scheduler:__aexit__:82 | Redis scheduler connection closed
+2026-01-21 22:11:37.539 | INFO     | applications:lifespan:431 | 🛑 TaskManager stopped
+2026-01-21 22:11:37.543 | INFO     | applications:lifespan:440 | 🧹 Cleaning up storage...
+2026-01-21 22:11:37.546 | INFO     | applications:lifespan:444 | ✅ Storage cleanup complete
+2026-01-21 22:11:37.550 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-01-21 22:15:21.235 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-21 22:15:21.245 | INFO     | bindufy:bindufy:187 | Agent ID: c9a40c1a4e1c4803b7c792038d4e8006
+2026-01-21 22:15:21.903 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-21 22:15:21.907 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:c9a40c1a4e1c4803b7c792038d4e8006
+2026-01-21 22:15:21.911 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-21 22:15:21.939 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-21 22:15:21.966 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-21 22:15:21.969 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-21 22:15:21.973 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:c9a40c1a4e1c4803b7c792038d4e8006
+2026-01-21 22:15:21.975 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-21 22:15:21.978 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-21 22:15:21.983 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=c9a40c1a4e1c4803b7c792038d4e8006)
+2026-01-21 22:15:21.987 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:c9a40c1a4e1c4803b7c792038d4e8006' successfully bindufied!
+2026-01-21 22:15:21.990 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: c9a40c1a4e1c4803b7c792038d4e8006
+2026-01-21 22:15:24.644 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-21 22:15:24.691 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-21 22:15:24.696 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-21 22:15:24.771 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-21 22:15:24.775 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-21 22:15:24.778 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-21 22:15:24.782 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-21 22:15:24.785 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-21 22:15:24.791 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-21 22:15:24.794 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-21 22:15:24.798 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-21 22:15:25.182 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-21 22:15:25.185 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-21 22:15:25.188 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-21 22:15:25.223 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-21 22:15:25.237 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-21 22:15:25.243 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-21 22:17:42.518 | INFO     | task_telemetry:wrapper:131 | TaskManager.send_message completed successfully
+2026-01-21 22:17:46.177 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 22:17:47.289 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-21 22:17:47.349 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-22 10:03:25.937 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-22 10:03:25.948 | INFO     | bindufy:bindufy:187 | Agent ID: 5f824521295240f5bf775b0894a716db
+2026-01-22 10:03:26.616 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-22 10:03:26.630 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:5f824521295240f5bf775b0894a716db
+2026-01-22 10:03:26.633 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-22 10:03:26.703 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-22 10:03:26.765 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-22 10:03:26.768 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-22 10:03:26.772 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:5f824521295240f5bf775b0894a716db
+2026-01-22 10:03:26.778 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-22 10:03:26.782 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-22 10:03:26.785 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=5f824521295240f5bf775b0894a716db)
+2026-01-22 10:03:26.790 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:5f824521295240f5bf775b0894a716db' successfully bindufied!
+2026-01-22 10:03:26.795 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: 5f824521295240f5bf775b0894a716db
+2026-01-22 10:03:31.862 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-22 10:03:31.916 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-22 10:03:31.921 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-22 10:03:32.139 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-22 10:03:32.142 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-22 10:03:32.145 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-22 10:03:32.147 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-22 10:03:32.151 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-22 10:03:32.158 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-22 10:03:32.161 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-22 10:03:32.167 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-22 10:03:39.649 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-22 10:03:39.654 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-22 10:03:39.658 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-22 10:03:43.786 | ERROR    | redis_scheduler:__aenter__:71 | Failed to connect to Redis: Error 22 connecting to localhost:6379. The remote computer refused the network connection.
+2026-01-22 10:03:44.293 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-01-22 10:09:40.646 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-22 10:09:40.657 | INFO     | bindufy:bindufy:187 | Agent ID: 84bd09f50a074302992862a9c24f72d5
+2026-01-22 10:09:41.444 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-22 10:09:41.447 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:84bd09f50a074302992862a9c24f72d5
+2026-01-22 10:09:41.451 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-22 10:09:41.482 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-22 10:09:41.509 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-22 10:09:41.516 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-22 10:09:41.519 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:84bd09f50a074302992862a9c24f72d5
+2026-01-22 10:09:41.523 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-22 10:09:41.527 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-22 10:09:41.530 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=84bd09f50a074302992862a9c24f72d5)
+2026-01-22 10:09:41.534 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:84bd09f50a074302992862a9c24f72d5' successfully bindufied!
+2026-01-22 10:09:41.538 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: 84bd09f50a074302992862a9c24f72d5
+2026-01-22 10:09:44.488 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-22 10:09:44.539 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-22 10:09:44.543 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-22 10:09:44.609 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-22 10:09:44.611 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-22 10:09:44.615 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-22 10:09:44.618 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-22 10:09:44.622 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-22 10:09:44.630 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-22 10:09:44.634 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-22 10:09:44.639 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-22 10:09:45.082 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-22 10:09:45.087 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-22 10:09:45.089 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-22 10:09:45.113 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-22 10:09:45.128 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-22 10:09:45.136 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-22 10:12:36.160 | WARNING  | applications:_favicon_endpoint:311 | Favicon not found: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\assets\light.svg
+2026-01-22 10:12:44.546 | INFO     | task_telemetry:wrapper:131 | TaskManager.send_message completed successfully
+2026-01-22 10:12:48.099 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-22 10:12:49.206 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-22 10:12:49.271 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-22 11:47:45.537 | INFO     | redis_scheduler:__aexit__:82 | Redis scheduler connection closed
+2026-01-22 11:47:45.702 | INFO     | applications:lifespan:431 | 🛑 TaskManager stopped
+2026-01-22 11:47:45.721 | INFO     | applications:lifespan:440 | 🧹 Cleaning up storage...
+2026-01-22 11:47:45.742 | INFO     | applications:lifespan:444 | ✅ Storage cleanup complete
+2026-01-22 11:47:45.759 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-01-22 11:47:45.772 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-01-22 11:47:45.804 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-01-22 11:48:39.582 | INFO     | bindufy:bindufy:185 | Validating handler function: handler
+2026-01-22 11:48:39.588 | INFO     | bindufy:bindufy:187 | Agent ID: 43313def4ec14e7e9bb9c98d17161306
+2026-01-22 11:48:40.454 | INFO     | did_setup:initialize_did_extension:43 | Initializing DID extension for agent: bindu-insight-agent
+2026-01-22 11:48:40.457 | INFO     | did_setup:initialize_did_extension:58 | DID extension initialized successfully: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:43313def4ec14e7e9bb9c98d17161306
+2026-01-22 11:48:40.459 | INFO     | bindufy:bindufy:213 | Loading agent skills...
+2026-01-22 11:48:40.478 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: question-answering v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\question-answering
+2026-01-22 11:48:40.493 | INFO     | skill_loader:load_skill_from_directory:94 | Loaded skill: insight-logging v1.0.0 from C:\Users\Admin\Desktop\Get_Bindu\bindu-insight-agent\bindu_insight_agent\skills\insight-logging
+2026-01-22 11:48:40.495 | INFO     | skill_loader:load_skills:130 | Loaded 2 skill(s)
+2026-01-22 11:48:40.498 | INFO     | bindufy:bindufy:224 | DID Extension setup complete: did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:43313def4ec14e7e9bb9c98d17161306
+2026-01-22 11:48:40.500 | INFO     | bindufy:bindufy:225 | Creating agent manifest...
+2026-01-22 11:48:40.502 | INFO     | manifest:create_manifest:171 | Creating agent manifest: name='bindu-insight-agent', version=1.0.0, kind=agent
+2026-01-22 11:48:40.504 | INFO     | manifest:create_manifest:297 | Agent manifest 'bindu-insight-agent' created successfully (id=43313def4ec14e7e9bb9c98d17161306)
+2026-01-22 11:48:40.510 | INFO     | bindufy:bindufy:299 | Agent 'did:bindu:salpekaratharva359_at_gmail_com:bindu-insight-agent:43313def4ec14e7e9bb9c98d17161306' successfully bindufied!
+2026-01-22 11:48:40.514 | INFO     | bindufy:bindufy:304 | Starting deployment for agent: 43313def4ec14e7e9bb9c98d17161306
+2026-01-22 11:48:43.055 | INFO     | applications:_register_routes:228 | Serving static files from: C:\Users\Admin\Desktop\Get_Bindu\.venv\Lib\site-packages\bindu\ui\static
+2026-01-22 11:48:43.097 | INFO     | server_runner:run_server:52 | Starting uvicorn server at 0.0.0.0:3773...
+2026-01-22 11:48:43.098 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-01-22 11:48:43.157 | INFO     | applications:lifespan:325 | 🔧 Initializing storage...
+2026-01-22 11:48:43.159 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-01-22 11:48:43.162 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-01-22 11:48:43.164 | INFO     | applications:lifespan:353 | ✅ Storage initialized: InMemoryStorage
+2026-01-22 11:48:43.166 | INFO     | applications:lifespan:356 | 🔧 Initializing scheduler...
+2026-01-22 11:48:43.171 | INFO     | factory:create_scheduler:90 | Creating scheduler backend: redis
+2026-01-22 11:48:43.174 | INFO     | factory:create_scheduler:103 | Using Redis scheduler (distributed, multi-process)
+2026-01-22 11:48:43.177 | INFO     | applications:lifespan:368 | ✅ Scheduler initialized: RedisScheduler
+2026-01-22 11:48:43.677 | WARNING  | openinference:setup:422 | Missing OpenInference packages - auto-installation disabled for safety
+2026-01-22 11:48:43.684 | INFO     | sentry:init_sentry:34 | Sentry is disabled
+2026-01-22 11:48:43.686 | INFO     | applications:lifespan:423 | 🔧 Starting TaskManager...
+2026-01-22 11:48:43.762 | INFO     | redis_scheduler:__aenter__:69 | Redis scheduler connected to redis://localhost:6379/0
+2026-01-22 11:48:43.782 | INFO     | applications:lifespan:429 | ✅ TaskManager started
+2026-01-22 11:48:43.786 | INFO     | redis_scheduler:receive_task_operations:128 | Starting to receive task operations from queue: bindu:tasks
+2026-01-22 11:49:21.034 | INFO     | task_telemetry:wrapper:131 | TaskManager.send_message completed successfully
+2026-01-22 11:49:23.974 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-22 11:49:25.365 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
+2026-01-22 11:49:25.434 | INFO     | task_telemetry:wrapper:131 | TaskManager.get_task completed successfully
